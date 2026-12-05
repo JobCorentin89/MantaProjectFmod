@@ -127,6 +127,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{a0535f9d-88d5-4369-817b-906f58b3851b}">
+		<property name="volume">
+			<value>-2.5</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -147,7 +150,7 @@
 	</object>
 	<object class="SnapshotModule" id="{5c46a9e3-3a3c-44df-8f34-406df7f591fb}">
 		<property name="length">
-			<value>4.4000000000000004</value>
+			<value>16.199999999999999</value>
 		</property>
 		<relationship name="automators">
 			<destination>{c513a8e6-e0ec-4196-b45e-27590f61ebab}</destination>
@@ -330,7 +333,7 @@
 	</object>
 	<object class="AutomationPoint" id="{132fdf69-c09d-4c84-b091-74ebc66a35aa}">
 		<property name="position">
-			<value>2.4000000000000004</value>
+			<value>14</value>
 		</property>
 		<property name="value">
 			<value>100</value>
@@ -341,7 +344,7 @@
 	</object>
 	<object class="AutomationPoint" id="{28df4137-85d3-4f9f-b370-edb113354697}">
 		<property name="position">
-			<value>4.5</value>
+			<value>15.200000000000001</value>
 		</property>
 		<property name="value">
 			<value>0</value>

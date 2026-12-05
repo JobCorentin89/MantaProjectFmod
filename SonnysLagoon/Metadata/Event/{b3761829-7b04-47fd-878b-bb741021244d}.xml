@@ -93,8 +93,11 @@
 	<object class="MixerBusPanner" id="{f2fe9b02-514b-4edf-a78a-f380557fef4c}" />
 	<object class="SingleSound" id="{6bf39e26-fbf2-4b2b-a3f0-22d06bd27a34}">
 		<property name="length">
-			<value>1.1333333333333333</value>
+			<value>0.5</value>
 		</property>
+		<relationship name="fadeOutCurve">
+			<destination>{f33b5e96-a904-4874-ab2c-a2eed2278cc1}</destination>
+		</relationship>
 		<relationship name="audioFile">
 			<destination>{8a2776c1-19f3-4863-a96e-5c08a722eb9d}</destination>
 		</relationship>
@@ -120,6 +123,14 @@
 	</object>
 	<object class="MixerBusPanner" id="{084dd979-3b4d-4131-bccb-eaeb0c24ea24}" />
 	<object class="MixerBusFader" id="{76019538-d0d3-4961-af2d-ad1611f88d7c}" />
+	<object class="FadeCurve" id="{f33b5e96-a904-4874-ab2c-a2eed2278cc1}">
+		<relationship name="startPoint">
+			<destination>{f8f1ff14-7244-4715-be18-37ee13de35e5}</destination>
+		</relationship>
+		<relationship name="endPoint">
+			<destination>{021f7c68-13ae-4aa1-8295-a4556967a09a}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusEffectChain" id="{678af903-58d5-417f-9b3c-83d2fcd90afc}">
 		<relationship name="effects">
 			<destination>{b9edca22-fa90-4909-97fd-cca1887ee658}</destination>
@@ -127,5 +138,24 @@
 	</object>
 	<object class="MixerBusPanner" id="{aca4df5c-4896-4033-8a18-14c84b820249}" />
 	<object class="MixerBusFader" id="{1e98e6c5-acdf-423e-9f33-d6c3b0878447}" />
+	<object class="AutomationPoint" id="{f8f1ff14-7244-4715-be18-37ee13de35e5}">
+		<property name="position">
+			<value>0.30000000000000004</value>
+		</property>
+		<property name="value">
+			<value>1</value>
+		</property>
+		<property name="curveShape">
+			<value>-0.397525847</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{021f7c68-13ae-4aa1-8295-a4556967a09a}">
+		<property name="position">
+			<value>0.5</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{b9edca22-fa90-4909-97fd-cca1887ee658}" />
 </objects>
