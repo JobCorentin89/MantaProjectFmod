@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{12143a9f-a4b9-4fe2-ad9d-49139d3abe5c}">
-		<property name="color">
-			<value>Red</value>
-		</property>
 		<property name="name">
-			<value>Env_Door_Open</value>
+			<value>Env_TempleDoor_Open_SlideDown</value>
 		</property>
 		<property name="outputFormat">
-			<value>2</value>
+			<value>1</value>
 		</property>
 		<relationship name="folder">
 			<destination>{c74c88fe-714c-4934-ab2f-33d308b7ed0e}</destination>
@@ -66,7 +63,7 @@
 	<object class="MarkerTrack" id="{c8165537-811a-43b0-bd06-fa6a92bf3485}" />
 	<object class="GroupTrack" id="{97e28ed5-b207-4eeb-9c43-44daaf3ddf58}">
 		<relationship name="modules">
-			<destination>{eaa24607-c27e-4448-bdc3-be2b47d2fa78}</destination>
+			<destination>{72e185b4-bf3b-4de1-81c7-958e0655ee22}</destination>
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{4346d108-fb61-4b71-a5f0-ee6829195982}</destination>
@@ -74,7 +71,7 @@
 	</object>
 	<object class="Timeline" id="{8bdf7745-de55-47a3-a6dd-5cc4d4e67323}">
 		<relationship name="modules">
-			<destination>{eaa24607-c27e-4448-bdc3-be2b47d2fa78}</destination>
+			<destination>{72e185b4-bf3b-4de1-81c7-958e0655ee22}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{e1f52a05-417f-439a-8332-9b07ba458056}">
@@ -94,18 +91,15 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{5d3bdbef-0abc-49df-8f54-97c687c058cf}" />
-	<object class="SingleSound" id="{eaa24607-c27e-4448-bdc3-be2b47d2fa78}">
+	<object class="SingleSound" id="{72e185b4-bf3b-4de1-81c7-958e0655ee22}">
 		<property name="length">
-			<value>1.7333333333333334</value>
+			<value>2.4946666666666668</value>
 		</property>
 		<relationship name="audioFile">
-			<destination>{8c5f71e1-d3dd-4a8c-b6f2-15b2cfe81926}</destination>
+			<destination>{72fc00df-e7d7-4c02-bfc6-5ec8e9dd25dd}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{4346d108-fb61-4b71-a5f0-ee6829195982}">
-		<property name="volume">
-			<value>-3</value>
-		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -122,7 +116,6 @@
 	<object class="MixerBusEffectChain" id="{fafeb32e-0e77-4819-a1bc-3783126a5d82}">
 		<relationship name="effects">
 			<destination>{730e1b5b-272e-4a19-b726-017e5455dd37}</destination>
-			<destination>{6dc3c909-2414-4321-a70a-883ea26ef48c}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{327657d6-edf4-49d1-b3e8-e7bc428b9a11}" />
@@ -134,28 +127,5 @@
 	</object>
 	<object class="MixerBusPanner" id="{2596ff48-7899-47af-a1cf-e943f9ebb8d2}" />
 	<object class="MixerBusFader" id="{730e1b5b-272e-4a19-b726-017e5455dd37}" />
-	<object class="SpatialiserEffect" id="{6dc3c909-2414-4321-a70a-883ea26ef48c}">
-		<property name="distanceRolloffType">
-			<value>1</value>
-		</property>
-		<property name="minimumDistance">
-			<value>10</value>
-		</property>
-		<property name="maximumDistance">
-			<value>91</value>
-		</property>
-		<property name="overrideRange">
-			<value>true</value>
-		</property>
-		<property name="extentMode">
-			<value>1</value>
-		</property>
-		<property name="soundSize">
-			<value>4.20000029</value>
-		</property>
-		<property name="minimumExtent">
-			<value>124</value>
-		</property>
-	</object>
 	<object class="MixerBusFader" id="{89792d8f-5a71-480c-aef2-d2d360b704a2}" />
 </objects>
